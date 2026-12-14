@@ -1,0 +1,6 @@
+{
+  "name": "StorePulse — Store Rating Platform",
+  "description": "Role-based full-stack store rating platform for system administrators, store owners, and users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
